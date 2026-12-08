@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FAF7F0"/><stop offset="100%" stop-color="#DCFCE7"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="248" rx="94" ry="12" fill="rgba(0,0,0,0.1)"/>
+  <rect x="114" y="74" width="172" height="164" rx="14" fill="#176B45" stroke="#125638" stroke-width="2"/>
+  <rect x="128" y="90" width="144" height="132" rx="10" fill="#FFFFFF"/>
+  <circle cx="200" cy="134" r="24" fill="#E8F3EC" stroke="#176B45" stroke-width="2"/>
+  <path d="M190 140 Q200 120 210 140 Q200 148 190 140 Z" fill="#176B45"/>
+  <text x="200" y="182" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="16" fill="#176B45">TEH CELUP</text>
+  <text x="200" y="202" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="12" fill="#6B7280">WANGI MELATI · ISI 25</text>
+</svg>

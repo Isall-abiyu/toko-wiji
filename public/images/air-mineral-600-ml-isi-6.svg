@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F9F7"/><stop offset="100%" stop-color="#E0F2FE"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="252" rx="104" ry="13" fill="rgba(0,0,0,0.1)"/>
+  <g stroke="#38BDF8" stroke-width="2" fill="#E0F2FE">
+    <rect x="120" y="76" width="46" height="164" rx="10"/><rect x="177" y="76" width="46" height="164" rx="10"/><rect x="234" y="76" width="46" height="164" rx="10"/>
+    <rect x="133" y="58" width="20" height="18" rx="3" fill="#0284C7"/><rect x="190" y="58" width="20" height="18" rx="3" fill="#0284C7"/><rect x="247" y="58" width="20" height="18" rx="3" fill="#0284C7"/>
+  </g>
+  <rect x="114" y="138" width="172" height="54" rx="8" fill="#0284C7"/>
+  <text x="200" y="162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="14" fill="#FFFFFF">AIR MINERAL 600 ml</text>
+  <text x="200" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="12" fill="#E0F2FE">PAK ISI 6 BOTOL</text>
+</svg>

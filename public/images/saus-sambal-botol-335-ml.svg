@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FAF7F0"/><stop offset="100%" stop-color="#FEE2E2"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="256" rx="54" ry="10" fill="rgba(0,0,0,0.12)"/>
+  <rect x="183" y="38" width="34" height="24" rx="4" fill="#176B45"/>
+  <path d="M184 62 L216 62 L232 114 L232 244 C232 250,226 254,220 254 L180 254 C174 254,168 250,168 244 L168 114 Z" fill="#DC2626"/>
+  <rect x="170" y="132" width="60" height="82" rx="6" fill="#FFFFFF"/>
+  <text x="200" y="162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="14" fill="#B91C1C">SAUS</text>
+  <text x="200" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="14" fill="#B91C1C">SAMBAL</text>
+  <text x="200" y="200" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="11" fill="#6B7280">335 ml</text>
+</svg>

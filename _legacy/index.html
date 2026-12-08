@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toko Kelontong Mba Wiji</title>
+<meta name="theme-color" content="#176B45">
+<meta name="description" content="Toko Kelontong Mba Wiji: belanja kebutuhan dapur dan rumah tangga, ambil di toko atau diantar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23176B45'/%3E%3Cpath d='M9 17H31L28.5 30H11.5Z' fill='%23F4C95D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#176B45"/><path d="M13 17 L16 10 M27 17 L24 10" stroke="#F4C95D" stroke-width="2" stroke-linecap="round"/><path d="M9 17 H31 L28.5 30 H11.5Z" fill="#F4C95D"/><path d="M16 21 V26 M20 21 V26 M24 21 V26" stroke="#176B45" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
+<noscript><div class="proto">Halaman ini membutuhkan JavaScript agar katalog dan keranjang dapat berfungsi.</div></noscript>
+<header><div class="wrap nav"><a class="logo" href="#beranda" aria-label="Mba Wiji, beranda"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>Mba Wiji<small>Toko Kelontong</small></span></a>
+  <nav class="links" aria-label="Navigasi utama"><a href="#beranda" data-nav="beranda">Beranda</a><a href="#katalog">Produk</a><a href="#pesanan" data-nav="pesanan">Pesanan Saya</a><a href="#lacak" data-nav="lacak">Lacak</a><a href="#keunggulan" data-nav="keunggulan">Tentang Kami</a><a href="#kontak" data-nav="kontak">Kontak</a></nav>
+  <div class="acts2"><button class="cartbtn" id="openCart" data-act="cart-open" aria-label="Buka keranjang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg><b id="cnt">0</b></button>
+  <a class="btn" href="#admin" data-nav="admin">Masuk Admin<b class="nb" id="nb" hidden>0</b></a></div>
+</div></header>
+
+<main id="top"><div class="view" data-view="beranda">
+<section class="hero"><div class="wrap">
+  <div><div class="kick">TOKO KELONTONG KELUARGA</div><h1>Belanja lebih mudah, dekat dari rumah.</h1>
+  <p>Kebutuhan sehari-hari, dekat dengan rumah. Belanja praktis dari toko kelontong tetangga Anda.</p>
+  <div class="row"><a class="btn acc" href="#katalog">Lihat Produk</a><a class="btn ghost" href="#keunggulan">Tentang Kami</a></div>
+  <div class="pills"><span class="pill">Ambil di toko</span><span class="pill">Diantar</span><span class="pill">Bayar saat ambil / diterima</span></div></div>
+  <div class="hero-art" aria-hidden="true"><span>🧺</span><i>🌾</i><i>🥚</i><i>🫒</i></div>
+</div></section>
+
+<section class="strip"><div class="wrap"><div><b>🚚</b><span><strong>Ambil atau diantar</strong>Pilih sesuai kebutuhan</span></div><div><b>📦</b><span><strong>Stok diperbarui toko</strong>Yang tampil, tersedia</span></div><div><b>📍</b><span><strong>Lacak pesanan</strong>Status dan peta tujuan</span></div></div></section>
+<section class="sec" style="padding-bottom:0"><div class="wrap"><h2>Belanja per kategori</h2><p class="sub">Pilih kategori, langsung lihat produknya.</p><div class="tiles" id="cats"></div></div></section>
+<section class="sec" style="padding-bottom:0"><div class="wrap"><h2>Produk unggulan</h2><p class="sub">Pilihan untuk kebutuhan harian.</p><div class="grid" id="feat"></div></div></section>
+<section class="sec" id="katalog"><div class="wrap">
+  <h2>Katalog produk</h2>
+  <p class="sub">Cari nama produk, pilih kategori, lalu urutkan sesuai kebutuhan.</p>
+  <div class="tools">
+    <input id="q" name="q" type="search" autocomplete="off" placeholder="Cari nama produk..." aria-label="Cari produk">
+    <select id="sort" aria-label="Urutkan"><option value="nama">Nama A–Z</option><option value="murah">Harga terendah</option><option value="mahal">Harga tertinggi</option></select>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</div></section>
+
+<section class="sec how"><div class="wrap"><h2>Cara memesan</h2><p class="sub">Tiga langkah, tanpa ribet.</p><ol class="hows"><li><b>1</b><h3>Pilih produk</h3><p>Cari di katalog, lalu masukkan ke keranjang.</p></li><li><b>2</b><h3>Isi data pesanan</h3><p>Pilih ambil di toko atau diantar. Anda akan mendapat kode pesanan.</p></li><li><b>3</b><h3>Lacak pesanan</h3><p>Pantau status dan peta tujuan memakai kode pesanan Anda.</p></li></ol></div></section>
+</div><section class="view pg" data-view="keunggulan" hidden><div class="wrap">
+  <h2>Belanja tanpa repot</h2><p class="lead">Empat hal yang kami jaga setiap hari di toko.</p>
+  <div class="vgrid">
+    <div class="vc"><h3>Stok jujur</h3><p>Yang tampil tersedia adalah yang benar-benar ada di rak.</p></div>
+    <div class="vc"><h3>Harga jelas</h3><p>Total dihitung di toko saat pesanan masuk, tanpa biaya tersembunyi.</p></div>
+    <div class="vc"><h3>Ambil atau diantar</h3><p>Pilih ambil di toko, atau minta diantar untuk area sekitar.</p></div>
+    <div class="vc"><h3>Pesanan tercatat</h3><p>Setiap pesanan langsung masuk ke catatan toko, jadi riwayat belanja mudah dicek.</p></div>
+  </div>
+</div></section>
+<section class="view pg" data-view="pesanan" hidden><div class="wrap">
+ <h2>Pesanan saya</h2><p class="lead">Riwayat pesanan yang dibuat dari perangkat ini. Untuk melihat pesanan dari perangkat lain, gunakan kode pesanannya di menu Lacak.</p>
+ <div id="mine"></div>
+</div></section>
+<section class="view pg" data-view="lacak" hidden><div class="wrap">
+ <h2>Lacak pesanan</h2><p class="lead">Masukkan kode pesanan (contoh: MW-20261029-1234) untuk melihat status, perjalanan pesanan, dan peta tujuan.</p>
+ <form class="tools" id="trkf"><label style="flex:1 1 280px">Kode pesanan<input id="trkno" autocomplete="off" placeholder="MW-YYYYMMDD-XXXX"></label><button class="btn">Lacak</button></form>
+ <div id="trkres"></div>
+</div></section>
+<section class="view pg" data-view="kontak" hidden><div class="wrap">
+ <h2>Kontak &amp; lokasi</h2>
+ <p class="lead">Datang langsung ke toko, hubungi lewat WhatsApp, atau pesan dari katalog.</p>
+ <div class="vgrid">
+  <div class="vc"><h3>Alamat toko</h3><p id="k-alamat"><i>Belum diatur oleh toko</i></p></div>
+  <div class="vc"><h3>Jam buka</h3><p id="k-jam"><i>Belum diatur oleh toko</i></p></div>
+  <div class="vc"><h3>WhatsApp</h3><p id="k-wa"><i>Belum diatur oleh toko</i></p></div>
+ </div>
+ <p style="margin-top:32px"><a class="btn" href="#beranda" style="text-decoration:none">Mulai belanja</a></p>
+</div></section>
+<section class="view pg" data-view="admin" hidden><div class="wrap adm-layout"><aside class="side" aria-label="Menu admin"><a class="logo" href="#beranda" aria-label="Mba Wiji, beranda"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>Mba Wiji<small>Toko Kelontong</small></span></a><button class="on" data-act="scroll" data-v="stats">Dashboard</button><button data-act="scroll" data-v="s-ord">Riwayat pesanan</button><button data-act="scroll" data-v="s-stok">Produk &amp; stok</button><button data-act="scroll" data-v="s-lap">Laporan</button></aside><div class="adm-main">
+ <div class="adm"><div><h2>Dashboard</h2><p class="sub" style="margin:4px 0 0">Daftar pesanan diperiksa otomatis setiap 30 detik. Semua data tersimpan di database toko.</p></div>
+ <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="who">MW · Mba Wiji / Administrator</span><button class="btn" id="out" data-act="logout">Keluar</button></div></div>
+ <div class="stats" id="stats"></div>
+ <div class="adm" style="margin-bottom:12px"><h3 class="h3a" id="s-ord" style="margin:0">Riwayat pesanan</h3><div class="tools" style="margin:0"><input id="osr" type="search" placeholder="Cari kode, nama, atau telepon" aria-label="Cari pesanan" style="width:250px"><select id="fst" aria-label="Filter status" style="width:auto"></select></div></div>
+ <div class="scroll"><table class="tbl"><thead><tr><th scope="col">Nomor</th><th scope="col">Waktu</th><th scope="col">Pelanggan</th><th scope="col">Total</th><th scope="col">Status</th><th scope="col" aria-label="Aksi"></th></tr></thead><tbody id="ordb"></tbody></table></div>
+ <h3 class="h3a" id="s-stok">Produk &amp; stok</h3>
+ <div class="scroll"><table class="tbl"><thead><tr><th scope="col">Produk</th><th scope="col">Kategori</th><th scope="col">Harga</th><th scope="col">Stok</th><th scope="col">Ketersediaan</th></tr></thead><tbody id="stk"></tbody></table></div>
+ <h3 class="h3a" id="s-lap">Laporan penjualan</h3>
+ <div class="tools"><label>Dari<input type="date" id="rf"></label><label>Sampai<input type="date" id="rt"></label><button class="btn ghost" id="csv" data-act="csv" type="button" style="align-self:end">Ekspor CSV</button></div>
+ <div id="rep"></div>
+ <h3 class="h3a">Akun admin</h3>
+ <form class="tools" id="af"><label style="flex:1 1 180px">Username<input id="au" autocomplete="username"></label><label style="flex:1 1 180px">Kata sandi saat ini<input id="ap" type="password" autocomplete="current-password"></label><label style="flex:1 1 180px">Kata sandi baru (opsional)<input id="an" type="password" autocomplete="new-password"></label><button class="btn ghost">Simpan akun</button></form>
+ <p class="err" id="ae" role="alert"></p>
+
+ <h3 class="h3a">Profil toko</h3><form class="tools" id="sf"><label style="flex:1 1 320px">Alamat toko (dipakai untuk peta pelacakan pesanan ambil di toko)<input id="sadr" maxlength="255" placeholder="mis. Jl. Contoh No. 1, Semarang"></label><label style="flex:1 1 160px">Telepon<input id="sphone" maxlength="30" inputmode="tel"></label><label style="flex:1 1 160px">WhatsApp<input id="swa" maxlength="30" inputmode="tel" placeholder="081234567890"></label><label style="flex:1 1 200px">Jam buka<input id="shours" maxlength="120" placeholder="mis. Setiap hari 06.00-21.00"></label><button class="btn ghost" style="align-self:end">Simpan profil</button></form>
+ <h3 class="h3a">Stok menipis &amp; nonaktif</h3><div id="lowl"></div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><a class="logo" href="#beranda" aria-label="Mba Wiji, beranda"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>Mba Wiji<small>Toko Kelontong</small></span></a><p>Kebutuhan sehari-hari, dekat dengan rumah. Belanja praktis dari toko kelontong tetangga Anda.</p></div>
+<div><h4>Jelajahi toko</h4><a href="#beranda">Beranda</a><a href="#katalog">Produk</a><a href="#keunggulan">Tentang Kami</a></div>
+<div><h4>Mampir &amp; hubungi kami</h4><a href="#kontak" id="f-alamat">Alamat toko belum diatur</a><a href="#kontak" id="f-kontak">Kontak toko belum diatur</a></div>
+<div class="copy">© 2026 Toko Kelontong Mba Wiji. Harga dalam Rupiah. Bayar saat ambil atau saat diterima.</div></div></footer>
+
+<div class="lane">
+  <button class="walker" id="cat" data-act="cat" aria-label="Kucing penjaga toko, klik untuk menyapa">
+    <span class="bubble" id="bub">Meong!</span>
+    <span class="flip"><svg class="cat" viewBox="0 0 64 40" aria-hidden="true">
+      <path class="tail" d="M8 24 C-2 22 -2 8 6 6 C2 12 4 18 12 20Z"/>
+      <rect class="leg b" x="14" y="26" width="5" height="13" rx="2.5"/><rect class="leg" x="20" y="26" width="5" height="13" rx="2.5"/>
+      <ellipse cx="28" cy="22" rx="20" ry="10"/>
+      <rect class="leg" x="34" y="26" width="5" height="13" rx="2.5"/><rect class="leg b" x="40" y="26" width="5" height="13" rx="2.5"/>
+      <circle cx="49" cy="14" r="9"/><path d="M42 8 L43 -1 L49 5Z M50 5 L56 -1 L57 8Z"/>
+      <rect x="44" y="21" width="10" height="2.4" rx="1.2" fill="#F4C95D"/>
+      <ellipse class="eye" cx="46" cy="13" rx="1.4" ry="1.8"/><ellipse class="eye" cx="53" cy="13" rx="1.4" ry="1.8"/>
+    </svg></span>
+  </button>
+</div>
+
+<div class="loader" id="loader" role="status" aria-live="polite" hidden><div class="ld-box"><div class="ld-track"><div class="ld-cat" id="ldCat"></div></div><p id="ldTxt">Memuat…</p></div></div>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Keranjang belanja" aria-hidden="true">
+  <div class="dh"><h2>Keranjang</h2><button class="x" id="closeCart" data-act="cart-close" aria-label="Tutup keranjang">×</button></div>
+  <div class="db" id="items"></div>
+  <div class="df"><div class="tot"><span>Total</span><span id="total">Rp0</span></div><button class="btn" id="toCheckout" data-act="checkout" style="width:100%">Lanjut ke checkout</button></div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
